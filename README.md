@@ -1,4 +1,6 @@
 # HighLevel Agency & Builder MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mooshee-highlevel-agency-mcp-da542fce/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mooshee-highlevel-agency-mcp-da542fce)
+
 
 Author: Daniel Hallman ([Moosh Works](https://mooshworks.com))
 
